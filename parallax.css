@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.parallax{
+    height: 100vh;
+    font-weight: bold;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/071/371/504/small/nature-background-nature-wallpaper-sunbeams-illuminate-a-vibrant-green-forest-floor-with-fallen-leaves-and-moss-covered-logs-photo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed ;
+
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+.parallax2{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/071/371/504/small/nature-background-nature-wallpaper-sunbeams-illuminate-a-vibrant-green-forest-floor-with-fallen-leaves-and-moss-covered-logs-photo.jpg);
+    align-items: center;
+}
+.parallax h1{
+    color: white;
+    font-size: 48px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+.box1{
+    padding: 40px 40px;
+    background: rgb(210, 140, 140);
+    text-align: center;
+}
+.page2{
+    padding: 40px 40px;
+    background: rgb(210, 140, 140);
+    text-align: center;
+}
+.page2 h2{
+    margin-bottom: 10px;
+    text-align: center;
+}
+
